@@ -1,0 +1,1 @@
+Append one zero coordinate to my 60 words in `../61-14-8/`. See that directory for the A4 × C3 construction, search program `m60.cpp` with headers and method. A mixed-orbit search also gave 60 directly on 62 points under C6 × C2 (`./search 11 62 7 14 60 62 1`), but I use padding so both results rest on the same design.

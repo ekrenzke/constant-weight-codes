@@ -1,0 +1,255 @@
+n	d	w	upper bound on the page	new upper bound	lower bound now	proof	note
+29	4	5	none shown (Johnson bound gives 4749)	4748	4539	upper-bounds/29-4-5/solution.lean	
+29	4	6	none shown (Johnson bound gives 18999)	18995	17724	upper-bounds/29-4-6/solution.lean	
+31	4	5	none shown (Johnson bound gives 6231)	6229	6138	upper-bounds/31-4-5/solution.lean	
+37	4	5	none shown (Johnson bound gives 13120)	13119	12546	upper-bounds/37-4-5/solution.lean	
+38	4	5	none shown (Johnson bound gives 14341)	14340	14023	upper-bounds/38-4-5/solution.lean	
+39	4	5	none shown (Johnson bound gives 16449)	16448	15618	upper-bounds/39-4-5/solution.lean	
+18	6	5	72	71	69	upper-bounds/18-6-5/solution-one-file.lean	
+18	6	8	427	425	260	upper-bounds/18-6-8/solution.lean	
+18	6	9	424	421	320	upper-bounds/18-6-9/solution.lean	
+19	6	9	789	786	504	upper-bounds/19-6-9/solution.lean	
+20	6	9	1363	1350	832	upper-bounds/20-6-9/solution.lean	
+20	6	10	1420	1417	944	upper-bounds/20-6-10/solution.lean	
+21	6	8	1665	1643	791	upper-bounds/21-6-8/solution.lean	
+21	6	9	2328	2289	1186	upper-bounds/21-6-9/solution.lean	
+21	6	10	2685	2657	1478	upper-bounds/21-6-10/solution.lean	
+22	6	9	3736	3691	1829	upper-bounds/22-6-9/solution.lean	
+22	6	10	4415	4392	2188	upper-bounds/22-6-10/solution.lean	
+22	6	11	5033	5029	2668	upper-bounds/22-6-11/solution.lean	
+23	6	5	170	169	147	upper-bounds/23-6-5/solution.lean	
+23	6	9	5819	5745	2331	upper-bounds/23-6-9/solution.lean	
+23	6	10	7521	7443	3008	upper-bounds/23-6-10/solution.lean	
+23	6	11	7953	7948	3650	upper-bounds/23-6-11/solution.lean	
+24	6	6	680	676	532	upper-bounds/24-6-6/solution.lean	
+24	6	10	12186	12169	4312	upper-bounds/24-6-10/solution.lean	
+24	6	11	14682	14645	5376	upper-bounds/24-6-11/solution.lean	
+24	6	12	15906	15895	5716	upper-bounds/24-6-12/solution.lean	
+25	6	7	2428	2414	1900	upper-bounds/25-6-7/solution.lean	
+25	6	9	12620	12618	4317	upper-bounds/25-6-9/solution.lean	
+25	6	10	19037	19036	6600	upper-bounds/25-6-10/solution-one-file.lean	
+25	6	11	24630	24588	8817	upper-bounds/25-6-11/solution.lean	
+25	6	12	30587	30460	9915	upper-bounds/25-6-12/solution.lean	
+26	6	7	2971	2970	2600	upper-bounds/26-6-7/solution.lean	
+26	6	8	7891	7845	3612	upper-bounds/26-6-8/solution.lean	
+26	6	11	42017	41420	13887	upper-bounds/26-6-11/solution.lean	
+26	6	12	50169	49083	15754	upper-bounds/26-6-12/solution.lean	
+26	6	13	61174	60920	16506	upper-bounds/26-6-13/solution.lean	
+27	6	8	10027	10023	4834	upper-bounds/27-6-8/solution.lean	
+27	6	9	23673	23535	8326	upper-bounds/27-6-9/solution.lean	
+27	6	11	66078	65731	19344	upper-bounds/27-6-11/solution.lean	
+28	6	9	31195	31182	11498	upper-bounds/28-6-9/solution.lean	
+29	6	5	364	362	336	upper-bounds/29-6-5/solution.lean	
+30	6	6	1820	1810	1341	upper-bounds/30-6-6/solution.lean	
+38	6	5	842	840	756	upper-bounds/38-6-5/solution.lean	
+38	6	6	4636	4635	3617	upper-bounds/38-6-6/solution.lean	
+39	6	5	889	888	819	upper-bounds/39-6-5/solution.lean	
+39	6	6	5473	5460	4091	upper-bounds/39-6-6/solution.lean	
+40	6	6	5926	5920	4318	upper-bounds/40-6-6/solution.lean	
+44	6	5	1311	1310	1274	upper-bounds/44-6-5/solution.lean	
+45	6	6	9832	9825	7003	upper-bounds/45-6-6/solution.lean	
+53	6	5	2341	2339	2201	upper-bounds/53-6-5/solution.lean	
+54	6	6	21069	21051	15795	upper-bounds/54-6-6/solution.lean	
+56	6	5	2755	2754	2520	upper-bounds/56-6-5/solution.lean	
+59	6	5	3233	3232	2897	upper-bounds/59-6-5/solution.lean	
+23	8	6	80	77	77	upper-bounds/23-8-6/solution-one-file.lean	optimum: A(23,8,6) = 77
+23	8	10	1012	1008	648	upper-bounds/23-8-10/solution.lean	
+24	8	6	92	84	78	upper-bounds/24-8-6/solution-one-file.lean	
+24	8	7	274	264	253	upper-bounds/24-8-7/solution-one-file.lean	
+24	8	10	1551	1535	960	upper-bounds/24-8-10/solution.lean	
+24	8	11	2142	2121	1378	upper-bounds/24-8-11/solution.lean	
+25	8	7	328	300	255	upper-bounds/25-8-7/solution-one-file.lean	
+25	8	8	850	825	759	upper-bounds/25-8-8/solution-one-file.lean	
+25	8	10	2333	2328	1248	upper-bounds/25-8-10/solution.lean	
+25	8	11	3422	3395	1722	upper-bounds/25-8-11/solution.lean	
+25	8	12	4087	4079	2610	upper-bounds/25-8-12/solution.lean	
+26	8	7	371	370	265	upper-bounds/26-8-7/solution.lean	
+26	8	8	1066	975	763	upper-bounds/26-8-8/solution-one-file.lean	
+26	8	10	3496	3481	1520	upper-bounds/26-8-10/solution.lean	
+26	8	11	5208	5165	2049	upper-bounds/26-8-11/solution.lean	
+26	8	12	6741	6711	3108	upper-bounds/26-8-12/solution.lean	
+26	8	13	7080	7056	3588	upper-bounds/26-8-13/solution.lean	
+27	8	7	499	498	303	upper-bounds/27-8-7/solution.lean	
+27	8	8	1252	1248	780	upper-bounds/27-8-8/solution.lean	
+27	8	10	4986	4884	1765	upper-bounds/27-8-10/solution.lean	
+27	8	11	7754	7703	2515	upper-bounds/27-8-11/solution.lean	
+27	8	12	10460	10459	3399	upper-bounds/27-8-12/solution.lean	
+27	8	13	11897	11896	4097	upper-bounds/27-8-13/solution.lean	
+28	8	8	1746	1743	1057	upper-bounds/28-8-8/solution.lean	
+28	8	9	3855	3752	1428	upper-bounds/28-8-9/solution.lean	
+28	8	10	7016	6956	2177	upper-bounds/28-8-10/solution.lean	
+28	8	11	11896	11740	3842	upper-bounds/28-8-11/solution.lean	
+28	8	12	17008	16966	4964	upper-bounds/28-8-12/solution.lean	
+28	8	13	21148	21059	6848	upper-bounds/28-8-13/solution.lean	
+28	8	14	22710	22419	6398	upper-bounds/28-8-14/solution.lean	
+29	8	5	39	38	36	upper-bounds/29-8-5/solution-one-file.lean	
+30	8	6	195	190	157	upper-bounds/30-8-6/solution-one-file.lean	
+31	8	7	863	841	480	upper-bounds/31-8-7/solution-one-file.lean	
+32	8	8	none shown (Johnson bound gives 3452)	3364	1713	upper-bounds/32-8-8/solution-one-file.lean	
+36	8	8	none shown (Johnson bound gives 6502)	6501	2742	upper-bounds/36-8-8/solution.lean	
+37	8	8	none shown (Johnson bound gives 7492)	7491	2862	upper-bounds/37-8-8/solution.lean	
+46	8	7	4337	4336	2294	upper-bounds/46-8-7/solution.lean	
+47	8	7	5094	5093	2644	upper-bounds/47-8-7/solution.lean	
+47	8	8	none shown (Johnson bound gives 25479)	25474	10995	upper-bounds/47-8-8/solution.lean	
+48	8	8	none shown (Johnson bound gives 30564)	30558	13194	upper-bounds/48-8-8/solution.lean	
+52	8	7	7577	7576	4123	upper-bounds/52-8-7/solution.lean	
+55	8	7	9617	9616	5303	upper-bounds/55-8-7/solution.lean	
+23	10	10	116	115	56	upper-bounds/23-10-10/solution.lean	
+23	10	11	135	133	66	upper-bounds/23-10-11/solution.lean	
+24	10	10	170	168	78	upper-bounds/24-10-10/solution.lean	
+24	10	11	222	221	95	upper-bounds/24-10-11/solution.lean	
+25	10	7	32	31	28	upper-bounds/25-10-7/solution.lean	
+25	10	9	157	154	75	upper-bounds/25-10-9/solution.lean	
+25	10	10	262	260	101	upper-bounds/25-10-10/solution.lean	
+25	10	11	379	378	126	upper-bounds/25-10-11/solution.lean	
+25	10	12	433	430	157	upper-bounds/25-10-12/solution.lean	
+26	10	7	36	35	30	upper-bounds/26-10-7/solution.lean	
+26	10	8	104	100	68	upper-bounds/26-10-8/solution.lean	
+26	10	9	213	212	91	upper-bounds/26-10-9/solution.lean	
+26	10	11	565	564	171	upper-bounds/26-10-11/solution.lean	
+26	10	12	691	690	214	upper-bounds/26-10-12/solution.lean	
+26	10	13	754	753	234	upper-bounds/26-10-13/solution.lean	
+27	10	7	48	43	36	upper-bounds/27-10-7/solution.lean	
+27	10	8	121	118	76	upper-bounds/27-10-8/solution.lean	
+27	10	11	871	870	243	upper-bounds/27-10-11/solution.lean	
+27	10	12	1190	1186	351	upper-bounds/27-10-12/solution.lean	
+27	10	13	1406	1400	427	upper-bounds/27-10-13/solution.lean	
+28	10	7	56	53	40	upper-bounds/28-10-7/solution.lean	
+28	10	8	168	150	85	upper-bounds/28-10-8/solution.lean	
+28	10	9	376	367	140	upper-bounds/28-10-9/solution.lean	
+28	10	11	1351	1341	308	upper-bounds/28-10-11/solution.lean	
+28	10	12	1977	1974	392	upper-bounds/28-10-12/solution.lean	
+28	10	13	2438	2432	756	upper-bounds/28-10-13/solution.lean	
+28	10	14	2628	2626	828	upper-bounds/28-10-14/solution.lean	
+29	10	7	66	62	45	upper-bounds/29-10-7/solution.lean	
+29	10	8	203	192	98	upper-bounds/29-10-8/solution.lean	
+29	10	9	523	483	168	upper-bounds/29-10-9/solution.lean	
+29	10	10	1090	1064	276	upper-bounds/29-10-10/solution.lean	
+29	10	11	2036	2019	406	upper-bounds/29-10-11/solution.lean	
+29	10	12	3091	3087	543	upper-bounds/29-10-12/solution.lean	
+29	10	13	4282	4276	795	upper-bounds/29-10-13/solution.lean	
+29	10	14	4927	4866	1458	upper-bounds/29-10-14/solution.lean	
+30	10	7	85	74	52	upper-bounds/30-10-7/solution.lean	
+30	10	8	247	232	112	upper-bounds/30-10-8/solution.lean	
+30	10	9	657	640	203	upper-bounds/30-10-9/solution.lean	
+30	10	10	1569	1449	373	upper-bounds/30-10-10/solution.lean	
+30	10	11	2924	2732	555	upper-bounds/30-10-11/solution.lean	
+30	10	12	5008	4570	770	upper-bounds/30-10-12/solution.lean	
+30	10	13	6724	6656	945	upper-bounds/30-10-13/solution.lean	
+30	10	14	8146	8120	1467	upper-bounds/30-10-14/solution.lean	
+30	10	15	8948	8944	1523	upper-bounds/30-10-15/solution.lean	
+31	10	7	109	92	62	upper-bounds/31-10-7/solution.lean	
+31	10	8	322	286	124	upper-bounds/31-10-8/solution.lean	
+31	10	9	822	799	247	upper-bounds/31-10-9/solution.lean	
+31	10	10	2036	1984	465	upper-bounds/31-10-10/solution.lean	
+31	10	11	4141	4083	713	upper-bounds/31-10-11/solution.lean	
+31	10	12	7259	6900	1015	upper-bounds/31-10-12/solution.lean	
+31	10	13	10530	10504	1395	upper-bounds/31-10-13/solution.lean	
+31	10	14	13519	13289	1914	upper-bounds/31-10-14/solution.lean	
+31	10	15	15031	14979	2179	upper-bounds/31-10-15/solution.lean	
+32	10	7	124	112	67	upper-bounds/32-10-7/solution.lean	
+32	10	8	402	368	145	upper-bounds/32-10-8/solution.lean	
+32	10	9	1143	1016	320	upper-bounds/32-10-9/solution.lean	
+32	10	10	2630	2556	558	upper-bounds/32-10-10/solution.lean	
+32	10	11	5696	5684	992	upper-bounds/32-10-11/solution.lean	
+32	10	12	10446	10065	1395	upper-bounds/32-10-12/solution.lean	
+32	10	13	16755	16460	1984	upper-bounds/32-10-13/solution.lean	
+32	10	14	22213	22115	2361	upper-bounds/32-10-14/solution.lean	
+32	10	15	26361	26284	2772	upper-bounds/32-10-15/solution.lean	
+32	10	16	27429	27324	3038	upper-bounds/32-10-16/solution.lean	
+33	10	6	32	31	31	upper-bounds/33-10-6/solution-one-file.lean	optimum: A(33,10,6) = 31
+33	10	7	146	140	75	upper-bounds/33-10-7/solution.lean	
+33	10	8	511	462	166	upper-bounds/33-10-8/solution.lean	
+34	10	7	155	150	86	upper-bounds/34-10-7/solution-one-file.lean	
+34	10	8	620	595	187	upper-bounds/34-10-8/solution.lean	
+35	10	8	678	656	211	upper-bounds/35-10-8/solution-one-file.lean	
+37	10	6	43	42	38	upper-bounds/37-10-6/solution.lean	
+37	10	8	832	831	262	upper-bounds/37-10-8/solution.lean	
+38	10	7	233	228	152	upper-bounds/38-10-7/solution.lean	
+39	10	8	1135	1111	328	upper-bounds/39-10-8/solution.lean	
+43	10	8	1709	1708	517	upper-bounds/43-10-8/solution.lean	
+52	10	7	630	628	490	upper-bounds/52-10-7/solution.lean	
+53	10	8	4173	4160	1851	upper-bounds/53-10-8/solution.lean	
+55	10	7	707	706	522	upper-bounds/55-10-7/solution.lean	
+56	10	8	4949	4942	2863	upper-bounds/56-10-8/solution.lean	
+62	10	7	1079	1077	760	upper-bounds/62-10-7/solution.lean	
+63	10	8	8497	8481	4357	upper-bounds/63-10-8/solution.lean	
+25	12	10	36	35	28	upper-bounds/25-12-10/solution.lean	
+26	12	11	66	65	42	upper-bounds/26-12-11/solution.lean	
+26	12	12	83	82	54	upper-bounds/26-12-12/solution.lean	
+27	12	12	139	138	82	upper-bounds/27-12-12/solution.lean	
+27	12	13	155	154	87	upper-bounds/27-12-13/solution.lean	
+28	12	11	147	146	71	upper-bounds/28-12-11/solution.lean	
+28	12	12	198	197	119	upper-bounds/28-12-12/solution.lean	
+28	12	14	264	263	172	upper-bounds/28-12-14/solution.lean	
+29	12	8	26	23	22	upper-bounds/29-12-8/solution-one-file.lean	
+29	12	9	59	58	42	upper-bounds/29-12-9/solution.lean	
+29	12	10	126	125	70	upper-bounds/29-12-10/solution.lean	
+29	12	11	197	195	88	upper-bounds/29-12-11/solution.lean	
+29	12	12	298	297	129	upper-bounds/29-12-12/solution.lean	
+29	12	13	441	439	157	upper-bounds/29-12-13/solution.lean	
+29	12	14	492	490	176	upper-bounds/29-12-14/solution.lean	
+30	12	9	74	73	45	upper-bounds/30-12-9/solution.lean	
+30	12	10	159	155	101	upper-bounds/30-12-10/solution.lean	
+30	12	11	268	266	120	upper-bounds/30-12-11/solution.lean	
+30	12	12	492	487	190	upper-bounds/30-12-12/solution.lean	
+30	12	13	642	640	240	upper-bounds/30-12-13/solution.lean	
+30	12	14	801	800	290	upper-bounds/30-12-14/solution.lean	
+30	12	15	894	893	309	upper-bounds/30-12-15/solution.lean	
+31	12	9	94	92	51	upper-bounds/31-12-9/solution.lean	
+31	12	10	197	193	109	upper-bounds/31-12-10/solution.lean	
+31	12	11	380	378	186	upper-bounds/31-12-11/solution.lean	
+31	12	12	679	676	310	upper-bounds/31-12-12/solution.lean	
+31	12	13	958	956	400	upper-bounds/31-12-13/solution.lean	
+31	12	14	1238	1236	510	upper-bounds/31-12-14/solution.lean	
+31	12	15	1435	1426	572	upper-bounds/31-12-15/solution.lean	
+32	12	10	245	242	123	upper-bounds/32-12-10/solution.lean	
+32	12	11	573	561	217	upper-bounds/32-12-11/solution.lean	
+32	12	12	952	951	496	upper-bounds/32-12-12/solution.lean	
+32	12	13	1497	1472	441	upper-bounds/32-12-13/solution.lean	
+32	12	14	2140	2123	900	upper-bounds/32-12-14/solution.lean	
+32	12	15	2511	2504	646	upper-bounds/32-12-15/solution.lean	
+32	12	16	2652	2647	1144	upper-bounds/32-12-16/solution.lean	
+33	12	12	none shown (Johnson bound gives 1496)	1372	497	upper-bounds/33-12-12/solution.lean	
+34	12	12	none shown (Johnson bound gives 2312)	2006	558	upper-bounds/34-12-12/solution.lean	
+35	12	12	none shown (Johnson bound gives 3518)	2729	750	upper-bounds/35-12-12/solution.lean	
+36	12	8	66	65	52	upper-bounds/36-12-8/solution.lean	
+36	12	12	none shown (Johnson bound gives 5277)	3582	1125	upper-bounds/36-12-12/solution.lean	
+37	12	8	74	73	55	upper-bounds/37-12-8/solution.lean	
+41	12	7	29	28	26	upper-bounds/41-12-7/solution-one-file.lean	
+41	12	8	128	127	85	upper-bounds/41-12-8/solution.lean	
+42	12	7	34	30	30	upper-bounds/42-12-7/solution-one-file.lean	optimum: A(42,12,7) = 30
+42	12	8	152	147	105	upper-bounds/42-12-8/solution-one-file.lean	
+43	12	7	38	34	32	upper-bounds/43-12-7/solution-one-file.lean	
+43	12	8	182	161	111	upper-bounds/43-12-8/solution-one-file.lean	
+44	12	7	44	38	38	upper-bounds/44-12-7/solution-one-file.lean	optimum: A(44,12,7) = 38
+44	12	8	209	192	124	upper-bounds/44-12-8/solution-one-file.lean	
+45	12	8	247	225	144	upper-bounds/45-12-8/solution-one-file.lean	
+50	12	7	57	56	56	upper-bounds/50-12-7/solution-one-file.lean	optimum: A(50,12,7) = 56
+51	12	8	363	357	350	upper-bounds/51-12-8/solution-one-file.lean	
+29	14	12	47	44	31	upper-bounds/29-14-12/solution.lean	
+30	14	12	62	60	39	upper-bounds/30-14-12/solution.lean	
+30	14	13	78	77	49	upper-bounds/30-14-13/solution.lean	
+30	14	14	95	94	62	upper-bounds/30-14-14/solution.lean	
+30	14	15	104	101	62	upper-bounds/30-14-15/solution.lean	
+31	14	13	129	124	60	upper-bounds/31-14-13/solution.lean	
+31	14	14	167	164	75	upper-bounds/31-14-14/solution.lean	
+31	14	15	183	181	80	upper-bounds/31-14-15/solution.lean	
+32	14	11	68	66	40	upper-bounds/32-14-11/solution.lean	
+32	14	12	118	116	60	upper-bounds/32-14-12/solution.lean	
+32	14	13	183	181	72	upper-bounds/32-14-13/solution.lean	
+32	14	14	233	231	96	upper-bounds/32-14-14/solution.lean	
+32	14	15	277	275	96	upper-bounds/32-14-15/solution.lean	
+32	14	16	295	294	122	upper-bounds/32-14-16/solution.lean	
+33	14	14	none shown (Johnson bound gives 404)	346	112	upper-bounds/33-14-14/solution.lean	
+34	14	14	none shown (Johnson bound gives 686)	585	150	upper-bounds/34-14-14/solution.lean	
+35	14	14	none shown (Johnson bound gives 1143)	804	242	upper-bounds/35-14-14/solution.lean	
+36	14	14	none shown (Johnson bound gives 1870)	1125	396	upper-bounds/36-14-14/solution.lean	
+37	14	14	none shown (Johnson bound gives 3008)	1580	398	upper-bounds/37-14-14/solution.lean	
+38	14	14	none shown (Johnson bound gives 4762)	2386	449	upper-bounds/38-14-14/solution.lean	
+39	14	14	none shown (Johnson bound gives 7428)	3318	511	upper-bounds/39-14-14/solution.lean	
+40	14	14	none shown (Johnson bound gives 11427)	4370	581	upper-bounds/40-14-14/solution.lean	
+41	14	14	none shown (Johnson bound gives 17352)	5826	659	upper-bounds/41-14-14/solution.lean	
+42	14	14	none shown (Johnson bound gives 26028)	7938	820	upper-bounds/42-14-14/solution.lean	
+59	14	8	59	57	57	upper-bounds/59-14-8/solution-one-file.lean	optimum: A(59,14,8) = 57. 58 is in R. Tripodo, hexagonmath.org 2611.00901 (November 2026), so only the step from 58 to 57 is new
+72	14	8	90	89	89	upper-bounds/72-14-8/solution-one-file.lean	optimum: A(72,14,8) = 89

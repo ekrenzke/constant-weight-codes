@@ -1,0 +1,1 @@
+This follows by one Johnson shortening step from [A(37,10,6) ≤ 42](../37-10-6/how.md), whose Lean proof is included. The blocks through each point, after deleting it, have intersections of size at most one and hence there are at most 42 of them. Count incidences: at most 38·42/7 = 228 blocks.

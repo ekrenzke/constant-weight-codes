@@ -1,0 +1,5 @@
+# A(30,10,7) ≤ 74
+
+Use shifted columns (cut=17): shift each pair count by +1 when the second point is in <17 words. Symmetry controls the total shift of the second moment. Mix this with the unshifted estimate using integer weights that depend on the number of shifted columns. The `rates30` witnesses force ordered singleton count below 262 at size ≥75, but the lower stages give ≥261 before rounding to even.
+
+Standalone Lean proof in `solution.lean`. See the [general theorem and derivation](../../bounds/lean/OddOverlap.md) (case `application30`). The main change from the previous bound is to use **all pairs within each private clique**, not just those containing the centre, in a weighted Fourier bound. We also count double neighbours by odd parity, and round intermediate edge bounds to even. Each `cert30_L` encodes the extra tests for stage L by rank r: the fields are k,h for the double test and q,d,e for the weighted test. Empty certificates use only the basic tests. All arithmetic witnesses are checked with `decide`.

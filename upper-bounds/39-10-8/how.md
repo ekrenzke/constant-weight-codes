@@ -1,0 +1,1 @@
+This follows by Johnson shortening from [A(38,10,7) ≤ 228](../38-10-7/how.md), itself from [A(37,10,6) ≤ 42](../37-10-6/how.md), whose Lean proof is included. The blocks through each point, after deleting it, have size 7 and distance at least 10 and hence there are at most 228 of them. Count incidences: at most floor(39·228/8) = 1111 blocks.
