@@ -11,7 +11,8 @@ new-codes.tsv    164 new codes, i.e. improved lower bounds: n, d, w, the lower b
                  lower bound, the best upper bound now, and the file.
                  new-codes/N-D-W/code.txt has one code word per line, as a 0/1 string of length n.
                  how.md is the agents' description of the construction.
-upper-bounds.tsv 254 new upper bounds: n, d, w, the upper bound on your page, the new upper bound, the best lower bound
+upper-bounds.tsv 254 upper bounds, 249 of them new as far as we know (see "Already published" below).
+                 Columns: n, d, w, the upper bound on your page, the new upper bound, the best lower bound
                  now, and the proof. For entries where the page shows only a lower bound, the column gives the value
                  that the Johnson bound (both parts) yields from the other bounds, and the new bound is below it.
                  Nine entries now have lower bound = upper bound (marked "optimum"). For A(44,12,7) = 38 and
@@ -33,9 +34,21 @@ Checks, done outside the agents' environment:
   A(33,10,6) and A(42,12,7) the final searches were also rewritten independently, with the same result.
 - no new upper bound is below a known lower bound.
 
-Already published: A(59,14,8) <= 58 is in R. Tripodo, hexagonmath.org 2611.00901 (November 2026); only the step
-from 58 to 57 is new here. We found the other bounds nowhere in print, but could not read every paper on packings
-with block size 5 to 7.
+Already published (corrected 27 December 2026; already-published.tsv lists every entry with its source):
+- A(59,14,8) <= 58 is by John Tripodo, hexagonmath.org 2611.00901 (November 2026); only the step from 58 to 57 is
+  new here.
+- Romain Kocupyr had already improved 36 of these upper bounds, github.com/RoaminS/brouwer-cw-bounds-lean4
+  (13 December 2026). Five of ours only equal those, so they are not new: A(23,10,10) <= 115, A(28,12,14) <= 263,
+  A(29,12,12) <= 297, A(30,12,10) <= 155 and A(32,14,16) <= 294. The other 31 are lower here.
+- github.com/elder-plinius/V3R1T4S (October 2026) already had A(31,10,7) <= 106, A(33,10,7) <= 145,
+  A(33,14,14) <= 348, A(35,14,14) <= 837, A(35,12,12) <= 2777 and A(36,12,12) <= 3613. With the Johnson bound these
+  also lower A(34,10,8) and A(n,14,14) for n = 34 and 36 to 42. All 15 are lower here.
+- Since these files were made, github.com/karma012382/binary-constant-weight-sdp-lean4-v1 (26 December 2026) has
+  improved three of ours: A(22,6,9) <= 3668, A(27,8,12) <= 10348 and A(28,8,14) <= 22147.
+- A(53,8,5) = 136 may not be new. P. J. Dukes and A. C. H. Ling, "Graph Divisible Designs and Packing Constructions",
+  Graphs and Combinatorics (doi 10.1007/s00373-014-1518-x), give optimal packings with block size 5 for
+  v = 13 (mod 20), which includes 53. We have seen only the abstract.
+We did not find the other bounds published, but we could not read every paper on packings with block size 5 to 8.
 
 Checking (from this folder):
 - codes:  python3 check/check_codes.py
