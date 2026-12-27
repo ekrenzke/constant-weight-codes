@@ -211,10 +211,10 @@ n	d	w	upper bound on the page	new upper bound	lower bound now	proof	note
 32	12	15	2511	2504	646	upper-bounds/32-12-15/solution.lean	
 32	12	16	2652	2647	1144	upper-bounds/32-12-16/solution.lean	
 33	12	12	none shown (Johnson bound gives 1496)	1372	497	upper-bounds/33-12-12/solution.lean	
-34	12	12	none shown (Johnson bound gives 2312)	2006	558	upper-bounds/34-12-12/solution.lean	
-35	12	12	none shown (Johnson bound gives 3518)	2729	750	upper-bounds/35-12-12/solution.lean	
+34	12	12	none shown (Johnson bound gives 2082)	2006	558	upper-bounds/34-12-12/solution.lean	
+35	12	12	none shown (Johnson bound gives 3161)	2729	750	upper-bounds/35-12-12/solution.lean	
 36	12	8	66	65	52	upper-bounds/36-12-8/solution.lean	
-36	12	12	none shown (Johnson bound gives 5277)	3582	1125	upper-bounds/36-12-12/solution.lean	
+36	12	12	none shown (Johnson bound gives 4740)	3582	1125	upper-bounds/36-12-12/solution.lean	
 37	12	8	74	73	55	upper-bounds/37-12-8/solution.lean	
 41	12	7	29	28	26	upper-bounds/41-12-7/solution-one-file.lean	
 41	12	8	128	127	85	upper-bounds/41-12-8/solution.lean	
@@ -251,5 +251,5 @@ n	d	w	upper bound on the page	new upper bound	lower bound now	proof	note
 40	14	14	none shown (Johnson bound gives 11427)	4370	581	upper-bounds/40-14-14/solution.lean	
 41	14	14	none shown (Johnson bound gives 17352)	5826	659	upper-bounds/41-14-14/solution.lean	
 42	14	14	none shown (Johnson bound gives 26028)	7938	820	upper-bounds/42-14-14/solution.lean	
-59	14	8	59	57	57	upper-bounds/59-14-8/solution-one-file.lean	optimum: A(59,14,8) = 57. 58 is in R. Tripodo, hexagonmath.org 2611.00901 (November 2026), so only the step from 58 to 57 is new
+59	14	8	59	57	57	upper-bounds/59-14-8/solution-one-file.lean	optimum: A(59,14,8) = 57. 58 was proved by John Tripodo, hexagonmath.org 2611.00901 (November 2026), so only the step from 58 to 57 is new
 72	14	8	90	89	89	upper-bounds/72-14-8/solution-one-file.lean	optimum: A(72,14,8) = 89

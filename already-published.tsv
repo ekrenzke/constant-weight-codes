@@ -1,0 +1,54 @@
+n	d	w	upper bound on the page	published earlier	ours	where it was published
+20	6	9	1363	1361	1350	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+20	6	10	1420	1419	1417	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+21	6	9	2328	2314	2289	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+22	6	9	3736	3733	3691	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+24	6	11	14682	14670	14645	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+24	6	12	15906	15898	15895	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+25	6	11	24630	24591	24588	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+25	6	12	30587	30560	30460	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+26	6	11	42017	41483	41420	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+26	6	13	61174	61120	60920	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+27	6	11	66078	65756	65731	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+23	10	10	116	115	115	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026); same value as ours
+23	10	11	135	134	133	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+24	10	10	170	169	168	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+25	10	9	157	155	154	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+25	10	10	262	261	260	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+28	10	13	2438	2436	2432	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+28	10	14	2628	2627	2626	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+31	10	7	109	106	92	https://github.com/elder-plinius/V3R1T4S, known-knowns/bigger-codes/2026-10-17-ada95ftw-787e2a09 (17 October 2026)
+33	10	7	146	145	140	https://github.com/elder-plinius/V3R1T4S, known-knowns/bigger-codes/2026-10-17-ada95ftw-37026903 (17 October 2026)
+34	10	8	620	616	595	follows by the Johnson bound from V3R1T4S
+28	12	14	264	263	263	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026); same value as ours
+29	12	11	197	196	195	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+29	12	12	298	297	297	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026); same value as ours
+30	12	10	159	155	155	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026); same value as ours
+30	12	11	268	267	266	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+30	12	12	492	490	487	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+31	12	10	197	194	193	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+31	12	11	380	379	378	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	12	10	245	244	242	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	12	11	573	564	561	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	12	15	2511	2509	2504	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	12	16	2652	2650	2647	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+34	12	12	none shown (Johnson bound gives 2082)	2074	2006	follows by the Johnson bound from RoaminS
+35	12	12	none shown (Johnson bound gives 3161)	2777	2729	https://github.com/elder-plinius/V3R1T4S, known-knowns/constant-weight-codes/2026-10-18-calgulbenkian-6b189cf6 (18 October 2026)
+36	12	12	none shown (Johnson bound gives 4740)	3613	3582	https://github.com/elder-plinius/V3R1T4S, known-knowns/constant-weight-codes/2026-10-18-calgulbenkian-f6f8d503 (18 October 2026)
+31	14	14	167	166	164	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+31	14	15	183	182	181	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	14	13	183	182	181	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	14	14	233	232	231	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	14	15	277	276	275	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026)
+32	14	16	295	294	294	https://github.com/RoaminS/brouwer-cw-bounds-lean4 (13 December 2026); same value as ours
+33	14	14	none shown (Johnson bound gives 404)	348	346	https://github.com/elder-plinius/V3R1T4S, known-knowns/constant-weight-codes/2026-10-18-calgulbenkian-0189cfa6 (18 October 2026)
+34	14	14	none shown (Johnson bound gives 686)	591	585	follows by the Johnson bound from V3R1T4S
+35	14	14	none shown (Johnson bound gives 1143)	837	804	https://github.com/elder-plinius/V3R1T4S, known-knowns/constant-weight-codes/2026-10-18-calgulbenkian-5782329f (18 October 2026)
+36	14	14	none shown (Johnson bound gives 1870)	1369	1125	follows by the Johnson bound from V3R1T4S
+37	14	14	none shown (Johnson bound gives 3008)	2202	1580	follows by the Johnson bound from V3R1T4S
+38	14	14	none shown (Johnson bound gives 4762)	3486	2386	follows by the Johnson bound from V3R1T4S
+39	14	14	none shown (Johnson bound gives 7428)	5438	3318	follows by the Johnson bound from V3R1T4S
+40	14	14	none shown (Johnson bound gives 11427)	8366	4370	follows by the Johnson bound from V3R1T4S
+41	14	14	none shown (Johnson bound gives 17352)	12703	5826	follows by the Johnson bound from V3R1T4S
+42	14	14	none shown (Johnson bound gives 26028)	19054	7938	follows by the Johnson bound from V3R1T4S
+59	14	8	59	58	57	https://hexagonmath.org/2611.00901, John Tripodo (23 November 2026)
